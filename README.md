@@ -12,7 +12,7 @@ We have refreshed the codebase with an improved implementation that **maintains 
 | CHAMELEON | 0.906          | 0.875           | 0.886          | 0.959          | 0.022 |
 | CAMO      | 0.874          | 0.848           | 0.868          | 0.941          | 0.041 |
 | COD10K    | 0.873          | 0.807           | 0.827          | 0.941          | 0.020 |
-| CHAMELEON | 0.890          | 0.859           | 0.876          | 0.942          | 0.029 |
+| NC4K | 0.890          | 0.859           | 0.876          | 0.942          | 0.029 |
 
 
 
